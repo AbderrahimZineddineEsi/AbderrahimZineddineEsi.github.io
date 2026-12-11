@@ -1,0 +1,1 @@
+import{t as e}from"./tabs.-GicXgIC.js";e(document.getElementById(`projects`));
